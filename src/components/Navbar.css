@@ -1,0 +1,23 @@
+nav.navbar {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    background: rgb(95, 122, 153);
+    padding: 15px;
+}
+
+nav.navbar a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 19px;
+    font-family: Roboto, sans-serif;
+    transition: .2s;
+    margin: 0 10px;
+}
+
+nav.navbar a:hover {
+    color: #abc1d9;
+}

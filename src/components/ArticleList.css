@@ -1,0 +1,17 @@
+.article-page {
+    display: flex;
+    justify-content: center;
+}
+
+.article-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.article-card {
+    width: 300px;
+    padding: 15px;
+    background: #EEE;
+    list-style-type: none;
+}
